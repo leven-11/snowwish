@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#08050b" />
+    <meta name="description" content="A Christmas wish written in pink stardust." />
+    <link rel="icon" type="image/svg+xml" href="./pine.svg" />
+    <title>一棵送给你的圣诞树</title>
+          <meta name="robots" content="noindex,nofollow,noarchive">
+          <meta name="referrer" content="no-referrer">
+          <style>
+            body { margin:0; background:#08050b }
+            #opening { position:fixed; inset:0; display:grid; place-content:center; text-align:center;
+              color:#f8dee9; background:radial-gradient(ellipse at center,#271527,#08050b 74%);
+              font:16px/1.8 'KaiTi',serif; padding:26px; letter-spacing:.07em }
+            #opening b { font:italic 28px Georgia,serif; margin-bottom:18px }
+            #opening a { color:inherit; margin:16px auto; padding:8px 24px }
+            #opening ~ main { visibility:hidden }
+          </style>
+    <script type="module" crossorigin src="./assets/index-C1kcAO1l.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B4k2lTpd.css">
+  <link rel="modulepreload" href="./assets/main-DZDmxtkJ.js"></head>
+  <body>
+    <section id="opening" role="status"><b>✧</b>
+          <span>正在点亮圣诞树…</span><a href="" hidden>重新打开</a></section>
+        <main aria-label="Polar Night winter scene">
+      <canvas id="winter" aria-label="Pink stardust Christmas tree with a crystal heart"></canvas>
+      <div class="ui" id="interface">
+        <header>
+          <a class="brand" href="#home" aria-label="Polar Night home"
+            ><span class="brand-mark" data-icon="pine"></span>
+            <span><strong>Polar Night</strong><small>A Quiet Christmas</small></span>
+          </a>
+          <div class="tools">
+            <button
+              class="round"
+              id="audio"
+              aria-label="Turn music on"
+              title="Turn music on"
+              aria-pressed="false"
+            >
+              <i data-icon="muted"></i>
+            </button>
+            <button
+              class="round"
+              id="fullscreen"
+              title="Enter fullscreen"
+              aria-label="Enter fullscreen"
+            >
+              <i data-icon="expand"></i>
+            </button>
+            <button
+              class="round"
+              data-panel="settings"
+              title="Scene settings"
+              aria-label="Scene settings"
+            >
+              <i data-icon="sliders"></i>
+            </button>
+          </div>
+        </header>
+        <nav aria-label="Scene navigation">
+          <button data-panel="home" aria-current="page"><i class="diamond"></i>Home</button>
+          <button data-panel="wish"><i class="diamond"></i>Wish</button>
+          <button data-panel="music"><i class="diamond"></i>Music</button>
+        </nav>
+        <div id="greeting" lang="zh-CN">
+          <h1>Merry Christmas</h1>
+          <p class="dedication"></p>
+          <p class="verse"></p>
+        </div>
+        <footer>
+          <span class="gesture"><i data-icon="drag"></i>Drag to explore</span>
+          <button id="skip">Skip intro <i data-icon="forward"></i></button>
+          <button id="hide"><i data-icon="eye"></i>Hide interface <kbd>H</kbd></button>
+        </footer>
+      </div>
+      <button id="restore" hidden title="Show interface" aria-label="Show interface">
+        <i data-icon="eye"></i>
+      </button>
+      <dialog id="dialog" aria-labelledby="panel-title">
+        <button class="close" aria-label="Close panel" title="Close">
+          <i data-icon="close"></i>
+        </button>
+        <div class="panel-icon"><i id="panel-icon" data-icon="letter"></i></div>
+        <h2 id="panel-title"></h2>
+        <section id="wish-panel" lang="zh-CN" hidden>
+          <div class="wish-copy"></div>
+          <p class="signature" lang="en"></p>
+        </section>
+        <section id="music-panel" hidden>
+          <div class="track">
+            <span class="record"><i data-icon="music"></i></span>
+            <div><strong id="track-name"></strong><small id="track-artist"></small></div>
+            <button class="round" id="play" aria-label="Play music">
+              <i data-icon="play"></i>
+            </button>
+          </div>
+          <label class="volume"
+            >Volume <input type="range" id="volume" min="0" max="100" value="50"
+          /></label>
+        </section>
+        <section id="settings-panel" hidden>
+          <fieldset>
+            <legend>Render quality</legend>
+            <div id="quality">
+              <button data-quality="low">Low</button><button data-quality="medium">Medium</button
+              ><button data-quality="high">High</button>
+            </div>
+          </fieldset>
+          <p class="help">
+            <i data-icon="spark"></i>Tap the heart for starlight.<br />Double-tap the tree to
+            scatter its stars.
+          </p>
+        </section>
+      </dialog>
+      <div id="notice" role="status"></div>
+    </main>
+  </body>
+</html>
